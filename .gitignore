@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+.pyc
+
+# Environment Variables
+.env
+z_project_folder_structure.txt
+
+# IDE
+.vscode/
+.idea/
