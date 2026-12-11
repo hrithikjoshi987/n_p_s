@@ -36,7 +36,7 @@ class UserResponse(UserBase):
     class Config:
         from_attributes = True
 
-class UserLogin(UserBase):
+class UserLogin(BaseModel):
     email: EmailStr
     password: str
 
