@@ -15,7 +15,7 @@ class User(Base):
     password_hash = Column(String(1000), nullable=False)
     role = Column(String(20), nullable=False) # 'admin', 'manager', 'developer'
     created_date_time = Column(DateTime, default=datetime.now(timezone.utc))
-
+    admin_id = Column(String(10), ForeignKey("users.id"), nullable=True,index=True,)
     # 1. Self-referencing (Reporting Manager hierarchy)
     manager = relationship("User", remote_side=[id], backref="reportees")
 

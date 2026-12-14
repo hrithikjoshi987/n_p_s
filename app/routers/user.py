@@ -43,5 +43,7 @@ def login_user(user_login_obj: UserLogin, db: Session = Depends(get_db)):
     print(user_login_obj.email)
     print(user_login_obj.password)
 
+    
+
     return None
 
